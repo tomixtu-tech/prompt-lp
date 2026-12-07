@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>副業×AIプロンプト集 — とも</title>
+<meta name="description" content="副業のSNSやnote、アフィリエイトの文章に使う、コピーして貼れるプロンプト集。初級・中級・上級をnoteで販売しています。">
+<style>
+:root{
+  --bg:#f3eee6;
+  --paper:#fffaf4;
+  --ink:#2f2a26;
+  --muted:#6f675e;
+  --line:#e0d6cb;
+  --accent:#a45c42;
+  --accent-soft:#f3e4db;
+  --serif:"Hiragino Mincho ProN","Yu Mincho","Hiragino Mincho Pro","Noto Serif CJK JP","Noto Serif JP","Source Han Serif JP",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.8;
+  min-height:100vh;
+  overflow-x:hidden;
+  text-rendering:optimizeLegibility;
+}
+a{color:inherit}
+.nowrap{white-space:nowrap}
+img,svg{max-width:100%;display:block}
+.wrap{width:100%;max-width:40rem;margin:0 auto;padding:0 20px}
+.bar{height:4px;background:var(--accent)}
+header{padding:28px 0 8px}
+header .label{
+  font-size:16px;
+  color:var(--muted);
+  letter-spacing:.08em;
+}
+main{padding-bottom:48px}
+
+.hero{padding:24px 0 40px}
+.hero h1{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(26px,7vw,34px);
+  line-height:1.45;
+  letter-spacing:.04em;
+  margin:0 0 20px;
+}
+.hero p{margin:0 0 1em;color:var(--ink)}
+.hero p:last-of-type{margin-bottom:28px;color:var(--muted)}
+
+.btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:48px;
+  padding:12px 20px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  border-radius:8px;
+  font-size:16px;
+  letter-spacing:.06em;
+  text-align:center;
+}
+.btn:hover{filter:brightness(1.05)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn-sub{
+  display:block;
+  margin-top:10px;
+  text-align:center;
+  font-size:16px;
+  color:var(--muted);
+  text-decoration:none;
+}
+
+section{padding:8px 0 36px;border-top:1px solid var(--line)}
+section h2{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:22px;
+  letter-spacing:.06em;
+  margin:24px 0 18px;
+}
+.lead{margin-bottom:16px}
+
+.people{list-style:none}
+.people li{
+  position:relative;
+  padding:12px 0 12px 18px;
+  border-bottom:1px solid var(--line);
+}
+.people li:last-child{border-bottom:0}
+.people li::before{
+  content:"";
+  position:absolute;
+  left:0;top:1.15em;
+  width:7px;height:7px;
+  border-radius:1px;
+  background:var(--accent);
+  opacity:.75;
+}
+
+.tiers{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:22px 20px 20px;
+}
+.card.full{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 0 0 1px var(--accent-soft)}
+@supports not (border-color:color-mix(in srgb,red 50%,white)){
+  .card.full{border-color:#c9a394}
+}
+.card .grade{
+  font-size:16px;
+  color:var(--accent);
+  letter-spacing:.1em;
+  margin-bottom:4px;
+}
+.card .price{
+  font-family:var(--serif);
+  font-size:28px;
+  font-weight:600;
+  letter-spacing:.04em;
+  line-height:1.3;
+  margin-bottom:10px;
+}
+.card .price span{font-size:16px;font-weight:500;margin-left:2px}
+.card p{margin-bottom:18px;color:var(--ink)}
+.card .btn{width:100%}
+
+.faq{display:flex;flex-direction:column;gap:20px}
+.faq h3{
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.04em;
+  margin-bottom:6px;
+}
+.faq p{color:var(--ink)}
+
+footer{
+  border-top:1px solid var(--line);
+  padding:28px 0 40px;
+  color:var(--muted);
+  font-size:16px;
+}
+footer .note-line{color:var(--ink);margin-bottom:8px}
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"></div>
+<div class="wrap">
+<header>
+  <p class="label">とも ／ noteの記事</p>
+</header>
+<main>
+  <div class="hero">
+    <h1>副業×AI<br>プロンプト集</h1>
+    <p>昼休みに、スマホを持ったまま、投稿の<span class="nowrap">1行目だけ</span>を考えていた。</p>
+    <p>副業のSNSやnote、アフィリエイトの文章に<span class="nowrap">使う</span>プロンプトを、コピーして貼れる形で、<span class="nowrap">初級・中級・上級</span>の3つにまとめました。</p>
+    <p>販売は、ともさんのnoteでしています。</p>
+    <a class="btn" href="https://note.com/quirky_toucan384">noteで見る</a>
+  </div>
+
+  <section aria-labelledby="who">
+    <h2 id="who">こんな人に</h2>
+    <ul class="people">
+      <li>昼休みや通勤のあいだに、投稿の文を考えている人</li>
+      <li>noteやブログを書くとき、書き出しで<span class="nowrap">よく止まる</span>人</li>
+      <li>紹介文を、毎回ゼロから書くのが少し重い人</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="inside">
+    <h2 id="inside">入っているもの</h2>
+    <p class="lead">SNSの投稿、noteやブログの記事、<span class="nowrap">アフィリエイト</span>の紹介文。それぞれ、コピーしてチャットに貼れるプロンプトです。</p>
+    <p>級によって分量は違います。どれも、自分の商品や状況に合わせて空欄を埋める使い方です。</p>
+  </section>
+
+  <section aria-labelledby="price">
+    <h2 id="price">3つの級</h2>
+    <div class="tiers">
+      <article class="card">
+        <p class="grade">初級</p>
+        <p class="price">500<span>円</span></p>
+        <p>短い投稿や、書き出しから始めたい人向けです。</p>
+        <a class="btn" href="https://note.com/quirky_toucan384">noteで見る</a>
+      </article>
+      <article class="card">
+        <p class="grade">中級</p>
+        <p class="price">1000<span>円</span></p>
+        <p>SNSと記事、両方の場面で使いそうな型を、もう少し広げてまとめています。</p>
+        <a class="btn" href="https://note.com/quirky_toucan384">noteで見る</a>
+      </article>
+      <article class="card full">
+        <p class="grade">上級</p>
+        <p class="price">2980<span>円</span></p>
+        <p>SNS、noteやブログ、紹介文まで、<span class="nowrap">ひととおり</span>入ったまとめです。</p>
+        <a class="btn" href="https://note.com/quirky_toucan384">noteで見る</a>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq">
+      <div>
+        <h3>どの級から読めばいいですか</h3>
+        <p>いまの自分に近いところからで大丈夫です。まずは初級を見て、足りないと感じたら次の級へ、という順でも構いません。各級の記事は、noteのプロフィールから選べます。</p>
+      </div>
+      <div>
+        <h3>スマホだけでも使えますか</h3>
+        <p>はい。プロンプトをコピーして、いつもの<span class="nowrap">チャット</span>に貼る使い方です。パソコンがなくても進められます。</p>
+      </div>
+      <div>
+        <h3>特定のAIでないと使えませんか</h3>
+        <p>特定の有料プランを前提にはしていません。いつも使っているチャットに貼って使えます。</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="note-line">リンク先はnoteです。</p>
+  <p>副業×AIプロンプト集 ／ とも</p>
+</footer>
+</div>
+</body>
+</html>
